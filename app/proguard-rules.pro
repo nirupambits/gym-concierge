@@ -1,0 +1,1 @@
+-keep class com.niru.gymconcierge.data.db.** { *; }
